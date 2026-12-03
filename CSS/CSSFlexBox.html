@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Flexbox (Flexible Box Layout) is a modern CSS layout module that makes it easier to design flexible and responsive layouts. It provides powerful alignment, spacing, and ordering features without relying on floats or positioning hacks.
+        To start using Flexbox, you need to set the container’s display to flex: 
+         .container {
+            display: flex;
+        }
+        */
+        /* 
+1. Flex Direction
+Defines the direction of the flex items inside the container.
+2. Flex Wrap
+Controls whether items should wrap to the next line when space runs out.
+3. Justify Content
+Aligns items along the main axis (horizontal if row, vertical if column).
+justify-content: flex-start | flex-end | center | space-between | space-around | space-evenly;
+4. Align Items
+Aligns items along the cross axis.
+*/
+        .container {
+            border: 2px solid red;
+            height: 60vh;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container div {
+            background-color: rgb(221, 202, 239);
+            margin: 5px;
+            border: 2px solid black;
+            height: 50px;
+            width: 50px;
+            color: red;
+            text-align: center;
+        }
+
+        /* Flex Item Properties
+These properties are applied to the child elements (flex items).
+1. Order
+Defines the order of items inside the container. Default is 0. */
+
+        .item1 {
+            order: 3;
+        }
+
+        .item3 {
+            order: 1;
+        }
+
+        .item2 {
+            order: 2;
+        }
+
+        /* 2. Flex Grow & Shrink
+Defines how items expand or shrink to fill available space.
+flex-grow: 1; → Item expands to fill space.
+flex-shrink: 1; → Item shrinks if needed 
+3. Align Self
+Overrides align-items for individual items.
+*/
+        .item1 {
+            flex-grow: 1;
+        }
+
+        .item2 {
+            flex-grow: 1;
+        }
+
+        .item3 {
+            flex-grow: 1;
+        }
+
+        .item2 {
+            align-self: flex-end;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="item1">1</div>
+        <div class="item2">2</div>
+        <div class="item3">3</div>
+        <div class="item4">4</div>
+        <div class="item5">5</div>
+    </div>
+</body>
+
+</html>

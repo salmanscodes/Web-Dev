@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Layout excercise</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .body{
+            background-color: lightgreen;
+        }
+
+        header {
+            position: sticky;
+            top: 0px;
+        }
+
+        nav {
+            background-color: green;
+            padding: 20px;
+
+        }
+
+        ul li {
+            list-style: none;
+            padding: 20px;
+            font-weight: bolder;
+            font-size: 25px;
+            display: inline;
+        }
+
+        ul a {
+            color: rgb(207, 232, 232);
+            text-decoration: none;
+        }
+
+        main{
+            background-color: black;
+        }
+        .main {
+            height: 60vh;
+            background-color: lightgreen;
+            margin:20px 20px 20px 20px;
+        }
+
+        .main1 {
+            height: 400px;
+            width: 400px;
+            background-color: blue;
+            border: 2px solid black;
+            display: inline-block;
+            padding: 20px;
+            margin: 20px 200px 200px 200px;
+        }
+
+        .m1 {
+            background-color: red;
+        }
+
+        .text {
+            background-color: aqua;
+            color: blueviolet;
+            height: 200px;
+            border-radius: 80px;
+            text-align: center;
+            margin: 20px;
+            padding: 40px;
+        }
+          .box {
+            height: 32px;
+            width: 32px;
+            background: orange;
+            position: fixed;
+            bottom: 12px;
+            right: 23px;
+            border-radius: 60px;
+        }
+
+        footer {
+            height: 80px;
+            background-color: bisque;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="/CSS/">Home</a></li>
+                <li><a href="/HTML/">Service</a></li>
+                <li><a href="/CSS/">About</a></li>
+                <li><a href="/HTML/">Contact us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<main>
+    <div class="main">
+        <span class="main1 m1"></span>
+        <span class="main1 m2"></span>
+    </div>
+
+
+    <div class="text">
+        <h2>Welcome to the Khudian Khass</h2>
+    </div>
+    </main>
+    <footer>
+        <div class="box"></div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-color website using CSS variables</title>
+    <style>
+        :root{
+            --pcolor:rgb(1, 99, 1);
+            --scolor:rgb(13, 156, 13);
+            --txt-color:white;
+        }
+        body{
+            background-color: var(--scolor);
+        }
+
+          *{
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+          }
+
+          nav{
+        background-color: var(--pcolor);
+        padding:12px;
+          }
+
+          ul li{
+            list-style: none;
+            padding:12px;
+            display:inline;
+           font-weight: bolder;
+          }
+           ul li a{
+            color:var(--txt-color);
+            text-decoration: none;
+          }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="/CSS/">Home</a></li>
+                <li><a href="/HTML/">About</a></li>
+                <li><a href="/CSS/">Services</a></li>
+                <li><a href="/HTML/">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+</body>
+</html>

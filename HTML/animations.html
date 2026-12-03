@@ -1,0 +1,118 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Image Rotate</title>
+
+    <style>
+        /* .image {
+            width: 200px;
+            transition: transform 1s ease;
+        }
+
+        .image:hover {
+            transform: rotate(180deg);
+        } */
+          .image {
+            width: 200px;
+            transition: transform 1s ease;
+            transform-origin: right center;
+        }
+
+        .image:hover {
+            transform: perspective(800px) rotateY(180deg);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div>
+        <img class="image" src="image1.png" alt="Image">
+    </div>
+
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Flip</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #ddd;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Book */
+        .book {
+            width: 300px;
+            height: 400px;
+            position: relative;
+            perspective: 1500px;
+        }
+
+        /* Both pages */
+        .page {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+
+            transform-origin: left center;
+            transition: transform 1.2s ease;
+
+            backface-visibility: hidden;
+        }
+
+        /* First page */
+        .page1 {
+            z-index: 2;
+        }
+
+        .page1 img,
+        .page2 img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Flip first page */
+        .book:hover .page1 {
+            transform: rotateY(-180deg);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="book">
+
+        <!-- Front page -->
+        <div class="page page1">
+            <img src="image1.png" alt="First Page">
+        </div>
+
+        <!-- Page underneath -->
+        <div class="page page2">
+            <img src="image2.png" alt="Second Page">
+        </div>
+
+    </div>
+
+</body>
+</html>

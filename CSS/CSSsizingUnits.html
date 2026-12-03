@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Sizing units</title>
+    <style>
+        /* Absolute means the size never changes according to screen or parent. 
+        it include px,cm,mm,in,pt,cm
+        */
+        .p{
+            color: red;
+            background-color: yellow;
+            width: 200mm;
+            height: 10mm;
+            padding: 5px;
+            border: 0.5cm solid black;
+            margin: 1in;
+            font-size: 20pt;
+        }
+
+        /* relative units depend on something else
+50%
+     depends on parent.
+2em
+      depends on parent font.
+2rem
+       depends on root font. By default root<html> font is 16px.
+50vw
+       depends on screen width.
+        */
+        .parent{
+            color:yellow;
+            background-color: red;
+            width:600px;
+            font-size: 20px;
+            border:1rem solid black;
+        }
+        .child{
+            color:blue;
+            background-color: aliceblue;
+            width:50%;
+            font-size: 2em;            
+            /* em is relative to the font size of the current element (or inherited font size from its parent). */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="p">Hi Today i am learning CSS Sizing units</div>
+    <div class="parent">
+        I am parent class
+        <div class="child">I am child class</div>
+    </div>
+</body>
+
+</html>

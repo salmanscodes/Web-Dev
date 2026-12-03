@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box Model</title>
+    <style>
+         .box{
+            background-color: red;
+         }
+
+         .box1{
+
+ /* The innermost component of the box model is the actual <content> of the element. It can be text, image, video, etc. */
+           color:black;
+
+/* The space between the actual content and the border of the element is the <padding>. */
+           padding:10px;
+
+/* The border surrounds the content and padding and gives the visual border of the element. */
+           border: 5px solid black;
+
+ /* The margin is the space outside the element that separates it from other elements in the layout */
+           margin: 5px;
+
+           /* Calculating Total Dimensions
+Total Width = Width + Left Padding + Right Padding + Left Border + Right Border + Left Margin + Right Margin
+Total Height = Height + Top Padding + Bottom Padding + Top Border + Bottom Border + Top Margin + Bottom Margin */
+
+            height:200px;
+
+            /* Border-box mean height include content+padding+border */
+            box-sizing: border-box;
+         }
+         .box2{
+            color:blue;
+            margin: 20px;
+            border: 10px solid blue;
+            padding:20px;
+            height:200px;
+            box-sizing: border-box;
+         }
+    </style>
+</head>
+<!-- <margin collapse> mean if margin of two elements overlap so maximum magin will be occur -->
+<body>
+    <div class="box box1">Hi Today I am learing CSS Box Model And i am Box1</div>
+    <div class="box box2">I am Box2</div>
+</body>
+
+</html>

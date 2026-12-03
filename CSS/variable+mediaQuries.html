@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Variables and Media Quries</title>
+    <style>
+        :root{
+            --mycolor:blue;
+            --seccolor: rgb(231, 164, 246); 
+            --defpad:15px;
+        }
+        *{
+            margin:0px;
+            padding:0px;
+        }
+        .box{
+            color:var(--mycolor);
+            background-color: var(--seccolor);
+            padding:var(--defpad);
+        }
+        
+        /*        Media Quries        */
+        @media only screen and (max-width:455px){
+            body{
+                background-color: var(--mycolor);
+                border:2px solid black;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        Hi Today I am learning CSS variables
+    </div>
+</body>
+</html>

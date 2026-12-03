@@ -1,0 +1,76 @@
+       <!-- When you style a webpage, sometimes multiple CSS rules target the same element. So, which one wins? 🤔 That’s where CSS specificity comes in. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS specificity</title>
+    <style>
+        /* here Css rules target the same element e.g h1 */
+        h1{
+            color:yellow;
+        }
+        .cred{
+            color:red;
+        }
+        .cblack{
+            color:black;
+        }
+         .cblue{
+            color:blue;
+        }
+        /* The cascade is the algorithm for solving conflicts where multiple CSS rules apply to an HTML element. 
+        The cascade algorithm has 4 distinct stages.
+1.Position and order of appearance: the order in which your CSS rules appear.
+2.Specificity: an algorithm that determines which CSS selector has the strongest match (inline > ID > class > element > universal).
+3.Origin: the order in which CSS appears and where it comes from, whether that is a browser style, CSS from a browser extension, or your authored CSS.
+4.Importance: some CSS rules are weighted more heavily than others, especially with the !important rule type.
+
+Specificity Calculation
+To calculate specificity, assign a value to each part of the selector:
+Universal Selector: 0
+Element selectors and pseudo-elements: 1
+Class selectors, attribute selectors, and pseudo-classes: 10
+ID selectors: 100
+Inline styles: 1000
+Then, add up the values of all the parts in the selector.
+
+ /* The specificity of this selector is 1  */
+        h2{
+            color: aqua;
+        }
+
+        /* The specificity of this selector is 10  */
+        .cpurple {
+            color: purple;
+        }
+
+        /* The specificity of this selector is 1 + 10 = 11  */
+        h2.yellow {
+            color: yellow;
+        }
+
+        /* This is an example of attribute selector. The specificity of this selector is 10 */
+        [data-x=a] {
+            color: maroon;
+        }
+
+        /* The specificity of this selector is 10  */
+        .cpink {
+            /*  here rule 4 are implmented */
+            color: pink !important;
+        }
+
+        /* The specificity of this selector is 1 + 10 + 10 + 10 + 10 = 41  */
+        a.harryclass.rohan-class[href]:hover {
+            color: blueviolet;
+        }
+    </style>
+</head>
+<body>
+  <h1 class="cred cblue cblack">Hi Today I am learing CSS specificity and cascade</h1>  
+   <div>
+        <h2 class="yellow cpink cpurple" data-x="a">CSS Specificity</h1>
+    </div>
+</body>
+</html>

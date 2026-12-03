@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animations</title>
+    <style>
+        .box {
+            background-color: red;
+            height: 600px;
+            width: 90vw;
+            position: relative;
+        }
+
+        .cir {
+            height: 100px;
+            width: 100px;
+            background-color: blue;
+            position: absolute;
+            border-radius: 50%;
+            bottom: 0;
+            left: 0;
+            animation: mymove 3s  linear infinite,SAR 1s  ease-out infinite alternate;
+        }
+
+        /* svg{
+            /*================= Animation Property =================*/
+        /* animation-name: SAR;
+            animation-duration: 4s;
+            animation-iteration-count:3;
+            animation-direction:alternate;       alternate mean the animation first run in forward direction then reverse direction after each iteration
+
+            animation-timing-function:ease-in-out;
+            animation-delay:3s;
+            animation-fill-mode:backwards;
+            animation-play-state:running; */
+
+        /* animation:
+        SAR 4s 3 ease-in-out 3s backwards reverse running,
+        mymove 3s 3 ease-in-out 3s backwards running; */
+
+        @keyframes SAR {
+            from {
+                bottom:0%;
+            }
+
+            to {
+                bottom:100%;
+            }
+        }
+
+        @keyframes mymove {
+            from {
+                left:0%;
+            }
+
+            to {
+                left:100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- <div class="box">
+    <svg height="100" width="100">
+    <circle cx="50" cy="50" r="40" stroke="black" stroke-width="3" fill="blue" />
+    </svg>
+    </div> -->
+    <div class="box">
+        <div class="cir"></div>
+    </div>
+</body>
+
+</html>

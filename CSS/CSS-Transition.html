@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transform and Transition</title>
+    <style>
+        .box{
+            background-color:red;
+            height:500px;
+            width:500px;
+        }
+        .item{
+            background-color: aqua;
+            border: 2px solid black;
+            height:200px;
+            width:200px;
+            /* ============= Transform Property =================== */
+            /* transform:rotate(45deg);     rotate along all axis */
+            /* transform:rotateX(45deg);    rotate along X-axis */ 
+            /* transform:rotateY(45deg);    rotate along Y-axis*/
+            /* transform:rotateZ(45deg);    rotate along Z-axis*/
+            /* transform:scale(0.5);        make the size double  */
+            /*transform:skew(20deg);        skew mean stretch the element  */
+            /*transform:translate(50px);    translate mean move the element */
+            /* transform:translate(50px) skew(45deg)scale(0.5)rotate(45deg); */
+            /* transform-origin:0% 0%;       change the origin point of the element */
+
+            /*================= Transition Property =================*/
+            transition-property: all;
+            transition-duration: 3s;
+            transition-timing-function:ease-in-out;
+            transition-delay: 1s;
+            /* transition: all 3s ease-in-out 1s;    we can write all components in one line */
+            }
+
+            .trans{
+             transform:translate(50px) skew(45deg)scale(0.5)rotate(45deg);
+             background-color:blue;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="box">
+        <div class="item trans"></div>
+    </div>
+</body>
+</html>

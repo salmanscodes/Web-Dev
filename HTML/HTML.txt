@@ -1,0 +1,282 @@
+=========================HTML======================
+HTML, which stands for "HyperText Markup Language," is the foundational language of
+the web. It's used to create and structure websites. By utilizing HTML tags, we can
+define the appearance and layout of a website. With a good grasp of these tags and
+their proper usage, creating beautiful websites becomes straightforward and efficient!
+
+HTML is used to define the layout of a page, providing a barebone structure for the
+content.
+
+HTML = Car body (only metal)
+CSS = Car paint, decoration etc.
+JavaScript = Car engine + Interior logic
+
+==Before HTML...
+Internet looked like this.
+Text only
+No Images
+No Links
+No Buttons
+No Design
+
+Then Tim Berners-Lee invented HTML in 1991.
+Purpose:
+To connect documents across the Internet.
+That changed the world.
+
+==================== What HTML Can Do ================
+HTML can create
+Headings
+Paragraphs
+Images
+Buttons
+Videos
+Audio
+Table
+Forms
+Navigation bars
+Blogs
+Portfolios
+Landing pages
+
+============= What HTML Cannot Do ===========
+HTML cannot
+Animate
+Design beautifully
+Perform calculations
+Store data
+Login users
+Create databases
+Those jobs belong to CSS, JavaScript, and backend technologies.
+
+=========== What is a Browser?=========
+A browser is software that reads HTML.
+Examples
+Google Chrome
+Microsoft Edge
+Firefox
+Safari
+Opera
+
+================What is a Tag?===============
+
+Everything inside
+<>
+is called a tag.
+Example
+<p>
+<h1>
+<img>
+
+============Types of Tags============
+There are TWO types.
+==================1. Container Tags==================
+They have opening and closing tags.
+Example
+<p>Hello</p>
+Opening
+<p>
+Closing
+</p>
+Everything between them is content.
+
+===============2. Empty Tags===========
+No closing tag.
+Example
+<br>
+Moves text to next line.
+Example
+<hr>
+Creates a horizontal line.
+Example
+<img>
+Displays image.
+
+============= HTML Element =============
+People confuse Tags and Elements.
+Tag <p>
+Element <p>Hello</p>
+Entire thing is an element.
+Opening Tag
++
+Content
++
+Closing Tag
+
+================== HTML Attribute ======================
+
+Attributes give extra information.
+Example
+<img src="cat.jpg">
+Here src is attribute.
+Value  cat.jp
+
+Another example
+<a href="google.com">
+Attribute href
+Value  google.com
+
+====================Basic HTML Document Structure========================
+
+Every HTML page follows this structure:
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+</head>
+
+<body>
+
+    <h1>Hello World</h1>
+
+</body>
+</html>
+
+=============== 1. <!DOCTYPE html> =============
+This tells the browser:
+"This document uses HTML5."
+It is not an HTML tag. It's an instruction to the browser.
+
+====================== 2. <html> ======================
+This is the root element. Everything else is placed inside it.
+<html>
+ ......
+</html>
+Think of it as the container for the entire webpage.
+
+==================== 3. <head> ====================
+The <head> contains information about the webpage that is not directly displayed on the page.
+Examples include:
+Page title
+Character encoding
+CSS files
+JavaScript files
+SEO information
+
+================== 4. <title>
+The <title> sets the text shown on the browser tab.
+<title>My Portfolio</title>
+It does not appear inside the webpage itself.
+
+=============================== 5. <body> ===========================
+The <body> contains everything the user actually sees:
+Headings
+Paragraphs
+Images
+Buttons
+Forms
+Videos
+Tables
+
+======================= <a> Tag (Anchor Element)===================
+Definition
+The <a> tag stands for Anchor.
+It is used to create hyperlinks.
+A hyperlink is a clickable element that takes the user to:
+Another webpage
+Another website
+A file (PDF, ZIP, etc.)
+An email address
+A phone number
+Another section of the same page
+
+<a href="https://www.google.com"
+   target="_blank">Google
+</a> 
+target="_blank" means:
+Open the destination in a new tab.
+
+================== <img> ==============
+<img> tag is used to display an image on a webpage.
+e.g
+<img src="cat.jpg" alt="A cat">
+lets break it down
+<img
+Opening of the image element.
+src="cat.jpg"
+Tells the browser where the image is located.
+
+alt="A white cat sleeping"
+Alternative text describing the image.
+>
+End of the tag.
+
+alt stands for:
+Alternative Text
+Why Do We Need alt?
+1. If the image fails to load
+Instead of a broken image with no explanation, users will see the alternative text.
+Example:
+❌ Image failed
+A white cat sitting on a sofa
+
+<img width="100" height="100" src="image1.png" alt="No image currently">
+width and height is use to adjust the image height and width
+==================== <table> ===============================
+The <table> tag in HTML is used to define tables, which are used to format and display
+tabular data.
+• <tr> tag: Used to display table row.
+• <td> tag: Used to display table data.
+• <th> tag: Used in place of table data for displaying table headers.
+We can define as many table rows as we want. To add a caption to the table, we use
+<caption> tag inside table.
+• <thead> tag: Used to wrap table head (caption & <tr> with <th>)
+• <tbody> tag: Used to wrap the table body.
+
+<td rowspan="2">Salman</td>
+<td colspan="2">19</td>
+
+rowspan is use to combine the multiple rows 
+colspan is use to combine multiple columns
+
+We can define as many table rows as we want. To add a caption to the table, we use
+<caption> tag inside table.
+
+<thead> tag: Used to wrap table head (caption & <tr> with <th>)
+<tbody> tag: Used to wrap the table body.
+
+
+========================= LISTS ===========================
+Lists are used to display content which represents a list.
+==UNORDERED LIST
+An unordered list is used to list items that do not have a specific order.
+<ul>
+<li>Home</li>
+<li>About</li>
+</ul>
+output:
+.Home
+.About
+
+==ORDERED LIST
+An ordered list is used to list items in a specific order, typically numbered.
+<ol>
+<li>Phone</li>
+<li>PC</li>
+<li>Laptop</li>
+</ol>
+output:
+1.Phone
+2.PC
+3.Laptop
+
+<ol type="A">
+type is use to number the list with specific number or letter
+A.Phone
+B.PC
+c.Laptop
+================= Definition list ====================
+<dl>
+    <dt>HTML</dt>
+    <dd>HTML stand for Hyper Text Markup Language</dd>
+</dl>
+output:
+HTML
+    HTML stand for Hyper Text Markup Language
+
+
+
+
+
+
+

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+             <!-- Selecter in CSS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selector</title>
+
+    <!-- The <element selector> selects the target element based on the specific type. Suppose you want to underline all the <p> tags; in this case, the element selector will be the best choice. -->
+        <style>
+        h1{
+            color:red;
+            background-color: black;
+        }
+
+        /* ID selector  */
+ /*  The ID selector targets the elements based on the specific ID. It is written with the hash # character followed by the ID name in the style sheet. */
+        #red{
+            color:rgb(195, 7, 195);
+        }
+
+        /* Class selector */
+    /* The class selector does the same job as the id selector, a class selector helps group various types of elements. Suppose, we want to give a custom style to a specific group of elements. In this case, the class selector is the best option.
+It is written with the period . character followed by the class name in the style sheet. */
+.css{
+    color:yellow;
+    background-color: blue;
+}
+             /* Universal selector */
+    /* Universal selector target the entire page  */
+    * {
+background-color:aqua;
+    }
+
+                 /*child selector  */
+        /* Child selector is the child of specific elment such <p> in <div>*/
+            div>p{
+                color:brown;
+            }
+
+            /* Descendent selector  */
+        /* if we want to color p inside div whereever it is  */
+        div p{
+color:chocolate;
+        }
+
+        /* Pseudo Selector */
+    /* specially for <a>*/
+        /* a:visted mean change color to given color if link is visited */
+        a:visited{
+            color:yellow; 
+        }
+
+        /* a:link mean change color to given color if link is not visited */
+        a:link{
+            color:green;
+        }
+
+        /* a:active mean change link color on clicking */
+        a:active{
+            background-color: blue;
+        }
+
+        a:hover{
+            background-color: red;
+        }
+
+/* if p is the first child of it parent change it color */
+        p:first-child{
+            color:purple;
+        }
+        </style>
+</head>
+<body>
+    <h1>Hi Today I am learning Selecters in CSS</h1>
+
+    <p id="red">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis aliquam, autem nesciunt nobis odio consectetur architecto quaerat error alias ad!
+    </p>
+
+    <div>This is element selector</div>
+    <div class="css">This is class selector</div>
+
+<div>
+<p>This is child selector in CSS</p>
+
+<span>
+    <!-- here p is not child of div as it is inside in span it is span child  -->
+<p>This is not child selector in CSS</p>
+</span>
+
+</div>
+
+<a href="https://www.google.com">Go to the google</a>
+<a target="_blank" href="https://www.facebook2.com">Open facebook</a>
+
+<footer>
+    <p>I am first child</p>
+    <p>I am second child</p>
+</footer>
+
+</body>
+</html>

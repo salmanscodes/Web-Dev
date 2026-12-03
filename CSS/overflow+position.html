@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>OverFlow and Position property</title>
+    <style>
+        .box1{
+            background-color: aqua;
+            color:navy;
+            height:20vh;
+            width:50vw;
+            border:5px solid black;
+            padding:10px;
+            margin:15px;
+
+            position:sticky;
+            top:0px;
+        /* overflow:visible scroll; */
+
+            /* Sometimes, content inside an element is larger than the available space. If not handled properly, this can break the layout or hide important information.
+CSS provides the overflow property to control how excess content is displayed.
+Syntax */
+            /* Values can be:
+               visible
+               hidden
+               scroll
+               auto */
+        }
+
+        .box2{
+            background-color:red;
+            color:red;
+            height:20vh;
+            width:50vw;
+            border:5px solid black;
+            padding:10px;
+            margin:15px;
+
+            position:relative;
+            top:50px;
+            right:50px;
+            z-index:1;
+        }
+        .box3{
+         background-color:pink;
+            color:navy;
+            height:20vh;
+            width:50vw;
+            border:5px solid black;
+            padding:10px;
+            margin:15px;
+
+            position:relative;
+            bottom:80px;
+            left:50px;
+            z-index:2;
+        }
+        .parent{
+            background-color: antiquewhite;
+            height:800vh;
+            width:80vw;
+            border:5px solid black;
+            padding:10px;
+            margin:15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+    <div class="box1">
+        <!-- <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Inventore, commodi voluptatibus autem accusamus veniam culpa soluta impedit tempore accusantium necessitatibus repellat sequi magni sunt quasi excepturi vel, adipisci ratione vitae exercitationem sapiente amet consequuntur minus! Illum minus labore repellendus praesentium, reprehenderit tempora. Laudantium, delectus quibusdam.</p> -->
+    </div>
+    <div class="box2"></div>
+    <div class="box3"></div>
+    </div>
+</body>
+</html>

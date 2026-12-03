@@ -1,0 +1,257 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+<title>MyWebsite.com</title>
+</head>
+<body>
+
+    <header>
+    <h1>This is my first website using HTML</h1>
+    <h2>HI i am learing HTML</h2>
+    <h3>This is my first bookmarks</h3>
+    </header>
+    <p>Lorem ipsum dolor sit amet.</p>
+<p>Lorem ipsum dolor sit amet consectetur<br> adipisicing elit. Explicabo, minus.</p>
+
+<a target ="_blanck" href="HTTPS://WWW.GOOGLE.COM">Open google</a> <br>
+<a target="_blank" href="https://chatgpt.com/c/6a54a742-73c0-83ee-b009-334ef5acb328">open chatgpt</a><br>
+<a href="SE past 1.pdf" download>download file</a> <br>
+<img width='100' height='100' src="image2.png" alt="No image currently"><br>
+<img width='100' height='100' src="img.svg" alt="No image currently">
+
+<table>
+    <thead>
+<tr>
+    <th>Name</th>
+    <th>City</th>
+    <th>age</th>
+</tr>
+    </thead>
+
+    <tbody>
+<tr>
+<td rowspan="2">Salman</td>
+<td>Kasur</td>
+<td>20</td>
+</tr>
+
+<tr>
+<td colspan="2" >Mohsin</td>
+<td>lahore</td>
+<td>45</td>
+
+</tr>
+
+<tr>
+<td>Salman</td>
+<td >Kasur</td>
+<td>20</td>
+</tr>
+
+    </tbody>
+
+<caption>Student details</caption>
+
+</table>
+
+<ul type="square">
+<li>Salman</li>
+<li>usman</li>
+<li>Arman</li>
+</ul>
+
+<ol type="a">
+<li>Salman</li>
+<li>usman</li>
+<li>Arman</li>
+</ol>
+
+<dl>
+    <dt>HTML</dt>
+    <dd>Html is hyper text markup language</dd>
+</dl>
+
+<form>
+<h1>University admission form </h1>
+     <label for="text">Enter text = </label> 
+    <input type="text" placeholder="Enter you text"><br>
+
+    <label for="name">Enter name = </label>
+    <input type="name"placeholder="Enter you name"><br>
+
+    <label for="password">Enter password = </label>
+    <input type="password" placeholder="Enter you password"><br>
+
+    <label for="color">choose color </label>
+    <input type="color"><br>
+
+    <label for="file">choose file = </label>
+     <input type="file">  
+
+<input type="range" min="0" max="100">
+
+<input type="checkbox">
+<label for="checkbox">I agree</label>
+
+<div>
+<select>
+    <option>1.Banana</option>
+    <option>1.Apple</option>
+    <option>1.Grape</option>
+</select>
+</div>
+
+<div>
+<input type="radio" id="CSS" name="fav" value="CSS">
+<label for="CSS">CSS</label>
+<input type="radio" id="HTML" name="fav" value="HTML">
+<label for="HTML">HTML</label>
+<input type="radio" id="JAVA" name="fav" value="JAVA">
+<label for="JAVA">JAVA</label>
+</div>
+
+<input type="button" onclick="alert('Hi salman')" value="click me">
+</form>
+
+<video src="video.mp4" controls height="300" loop muted poster="image1.png"></video>
+
+<audio src="horse.ogv" controls preload="auto"></audio>
+
+<svg height="100" width="100">
+    <circle cx="50" cy="50" r="40" stroke="black" stroke-width="3" fill="red" />
+</svg>
+
+<svg height="30" width="30">
+    <rect width="300" height="300" style="fill:#00ff2a;stroke-width:1;stroke:rgb(206, 13, 13)" />
+</svg>
+
+<!--            Entites in HTML
+ when write < symbol browser think it is tag like <P> or <h1> but we write less than symbol so for
+    this purpose we use &alt;
+    for >  we use &gt;
+    for &  we use &amp;
+    for " we use &quot;
+    for ' we use &apos;
+    for space we use &nbsp;
+    for © we use &copy;
+    for ® we use &reg
+    for ™ we use &trade;
+    for $ we use &#36;
+    for € symbol we use &euro;
+    for ≤ we use &le;
+    for ≠ we use &ne;
+    for ± we use &plusmn
+    for ← we &larr;
+    for →  we &rarr
+    for ♥,♣,♦,♠ we use &hearts; , &culbs; , &diams; , &spades
+-->
+
+<p>5&lt;10</p>
+<p>5&gt;10</p>
+<p>T&amp;T</p>
+<p>&quot;Hello&quot;</p>
+<P>It&apos;s is raining</P>
+<p>Hello              world</p>
+<p>Hello&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;world</p>
+<p>&copy;</p>
+<p>&reg;</p>
+<p>&trade;</p>
+<p>&#36;  &le; &ne; &plusmn; &larr;</p>
+<p>&hearts; &clubs; &diams; &spades;</p>
+
+<!-- ======= The Quotation Tags ======
+  are important because they add meaning (semantics) to quoted text. Instead of just making text look different, they tell the browser, search engines, and assistive technologies that "this text is a quotation or citation." 
+<q>	            Short inline quotation
+<blockquote>	Long quotation (block-level)
+<cite>	        Citation (title of a work)
+<abbr>	        Abbreviation
+<address>	    Contact information
+    A <blockquote> can include a cite attribute that points to the source URL of the quotation.
+    The cite attribute is for machines (browsers, tools, search engines). It is not displayed on the webpage.
+  -->
+
+  <p>Teacher said <q>Practice makes perfect.</q></p>
+  <p>Teacher said <blockquote>Practice makes perfect.</blackquote></p>
+
+<blockquote cite="https://example.com">
+Learning never stops.
+</blockquote>
+
+<p>
+I recently watched <cite>Bahubali</cite>.
+</p>
+
+<abbr title="Hyper text markup language">
+HTML
+</abbr>
+
+<footer>
+<address>
+Email:
+support@example.com
+<br>
+Phone:
++92 300 1234567
+</address>
+</footer>
+<!-- The <code> element represents computer code. -->
+    <p>
+<code>&lt;h1&gt;</code>
+<code>printf()</code>
+    </p>
+<!-- <pre> means Preformatted Text Normally HTML ignores extra spaces. -->
+    <!-- but in <pre> spacing is preserved -->
+<!-- 
+<code>	Computer code
+<pre>	Preserve formatting
+<kbd>	Keyboard input
+<samp>	Program output
+<var>	Variable -->
+    <pre>
+<code>
+#include &lt;iostream&gt;
+
+using namespace std;
+
+int main()
+{
+    cout &lt;&lt; "Hello";
+}
+</code>
+   </pre>
+
+   <!-- <kbd> Represents keyboard input. -->
+<p>
+Press
+<kbd>f5</kbd>
++
+<kbd>Ctrl</kbd>
+</p>
+
+<pre>
+<code>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;My Website&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello World&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code>
+</pre>
+
+<!-- The <canvas> element is a drawing area in HTML.
+By itself, it is just a blank rectangle.
+JavaScript is used to draw inside it.
+Think of it as a blank sheet of paper. 
+notebook is itself canvas drawing in notebook is use Javascript
+Because HTML only creates the canvas.
+JavaScript does the drawing.
+-->
+
+</body>
+
+</html>

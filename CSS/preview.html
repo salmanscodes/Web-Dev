@@ -1,0 +1,183 @@
+@'
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronics Store - Product Preview</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .whatsapp-float { position: fixed; bottom: 20px; right: 20px; z-index: 50; }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-900">
+    <nav class="bg-white shadow-md sticky top-0 z-40">
+        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+            <div class="flex items-center space-x-4">
+                <button class="md:hidden text-2xl">☰</button>
+                <h1 class="text-xl font-bold text-blue-600">ElectroStore</h1>
+            </div>
+            <div class="flex-grow max-w-lg mx-4 hidden md:block">
+                <input type="text" placeholder="Search products, brands, categories..." class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+            </div>
+            <div class="flex items-center space-x-4">
+                <button class="text-2xl">🛒 <span class="text-xs bg-red-500 text-white px-2 py-1 rounded-full absolute -mt-4 ml-3">3</span></button>
+                <button class="hidden md:block bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Login</button>
+            </div>
+        </div>
+    </nav>
+    <div class="container mx-auto px-4 py-4 text-sm text-gray-600">
+        <a href="#" class="hover:text-blue-600">Home</a> > 
+        <a href="#" class="hover:text-blue-600">Mobile Phones</a> > 
+        <span class="font-medium text-gray-900">Samsung Galaxy A54 5G</span>
+    </div>
+    <div class="container mx-auto px-4 pb-10 grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-white p-4 rounded-lg shadow-sm">
+            <div class="w-full h-80 bg-gray-50 flex items-center justify-center rounded-lg overflow-hidden">
+                <img src="https://images.samsung.com/is/image/samsung/p6pim/pk/2202/sm-a546ezkhmea/gallery/pk-galaxy-a54-5g-sm-a546-sm-a546ezkhmea-532257437?$650_546_PNG$" alt="Samsung Galaxy A54" class="object-contain h-full w-full">
+            </div>
+            <div class="flex space-x-2 mt-4">
+                <div class="w-20 h-20 bg-gray-100 border-2 border-blue-600 rounded-lg cursor-pointer p-1"><img src="https://images.samsung.com/is/image/samsung/p6pim/pk/2202/sm-a546ezkhmea/gallery/pk-galaxy-a54-5g-sm-a546-sm-a546ezkhmea-532257437?$650_546_PNG$" class="w-full h-full object-contain"></div>
+                <div class="w-20 h-20 bg-gray-100 rounded-lg cursor-pointer p-1"><img src="https://images.samsung.com/is/image/samsung/p6pim/pk/2202/sm-a546ezbgmea/gallery/pk-galaxy-a54-5g-sm-a546-sm-a546ezbgmea-532257329?$650_546_PNG$" class="w-full h-full object-contain"></div>
+            </div>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-sm">
+            <h2 class="text-2xl font-bold text-gray-800">Samsung Galaxy A54 5G</h2>
+            <p class="text-gray-500 mt-1">Brand: Samsung | Model: SM-A546E</p>
+            <div class="flex items-center mt-4">
+                <span class="text-2xl font-bold text-gray-900">PKR 68,000</span>
+                <span class="text-lg text-gray-400 line-through ml-3">PKR 75,000</span>
+                <span class="ml-3 bg-red-100 text-red-600 text-sm font-semibold px-2 py-1 rounded">10% OFF</span>
+            </div>
+            <p class="text-sm text-green-600 font-medium mt-2">✓ In Stock | Condition: New</p>
+            <div class="mt-6">
+                <label class="block text-sm font-medium text-gray-700">RAM</label>
+                <div class="flex space-x-2 mt-2">
+                    <button class="px-4 py-2 border-2 border-blue-600 text-blue-600 rounded-lg text-sm font-medium">8GB</button>
+                    <button class="px-4 py-2 border-2 border-gray-200 text-gray-700 rounded-lg text-sm font-medium hover:border-gray-400">12GB</button>
+                </div>
+            </div>
+            <div class="mt-4">
+                <label class="block text-sm font-medium text-gray-700">Storage</label>
+                <div class="flex space-x-2 mt-2">
+                    <button class="px-4 py-2 border-2 border-blue-600 text-blue-600 rounded-lg text-sm font-medium">128GB</button>
+                    <button class="px-4 py-2 border-2 border-gray-200 text-gray-700 rounded-lg text-sm font-medium hover:border-gray-400">256GB</button>
+                </div>
+            </div>
+            <div class="mt-6 flex items-center">
+                <span class="text-sm font-medium text-gray-700 mr-4">Quantity</span>
+                <div class="flex items-center border rounded-lg">
+                    <button class="px-3 py-1 text-lg text-gray-600 hover:bg-gray-100">-</button>
+                    <input type="text" value="1" class="w-12 text-center border-x focus:outline-none">
+                    <button class="px-3 py-1 text-lg text-gray-600 hover:bg-gray-100">+</button>
+                </div>
+            </div>
+            <div class="mt-8 grid grid-cols-2 gap-4">
+                <button class="bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition">🛒 Add to Cart</button>
+                <button class="bg-gray-800 text-white py-3 rounded-lg font-semibold hover:bg-gray-900 transition">⚡ Buy Now</button>
+                <button class="border-2 border-yellow-500 text-yellow-600 py-3 rounded-lg font-semibold hover:bg-yellow-50 transition">💰 Pay Advance</button>
+                <button id="installment-btn" class="border-2 border-green-500 text-green-600 py-3 rounded-lg font-semibold hover:bg-green-50 transition">📅 Buy on Installments</button>
+            </div>
+            <button id="wa-inquiry-btn" class="w-full mt-4 flex items-center justify-center bg-green-500 text-white py-3 rounded-lg font-semibold hover:bg-green-600 transition">
+                💬 Inquire on WhatsApp
+            </button>
+        </div>
+    </div>
+    <div class="container mx-auto px-4 pb-10">
+        <div class="bg-white p-6 rounded-lg shadow-sm max-w-4xl mx-auto">
+            <h3 class="text-xl font-bold mb-6 border-b pb-2">📊 Installment Calculator</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Select Plan</label>
+                        <select id="months" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            <option value="3">3 Months</option>
+                            <option value="6" selected>6 Months</option>
+                            <option value="9">9 Months</option>
+                            <option value="12">12 Months</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Down Payment (PKR)</label>
+                        <input type="number" id="downpayment" value="20000" min="0" max="68000" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div class="bg-blue-50 p-3 rounded-lg text-sm text-blue-800">
+                        <p>Markup / Service Charge: <strong>5%</strong></p>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg border">
+                    <div class="flex justify-between mb-3">
+                        <span class="text-gray-600">Remaining Balance:</span>
+                        <span id="balance" class="font-semibold">PKR 48,000</span>
+                    </div>
+                    <div class="flex justify-between mb-3">
+                        <span class="text-gray-600">Markup Amount (5%):</span>
+                        <span id="markup" class="font-semibold">PKR 2,400</span>
+                    </div>
+                    <div class="flex justify-between mb-3 pb-3 border-b">
+                        <span class="text-gray-600">Total Payable:</span>
+                        <span id="total" class="font-semibold">PKR 50,400</span>
+                    </div>
+                    <div class="flex justify-between mt-4">
+                        <span class="text-lg font-medium text-gray-900">Monthly Installment:</span>
+                        <span id="monthly" class="text-xl font-bold text-blue-600">PKR 8,400</span>
+                    </div>
+                    <button class="w-full mt-6 bg-green-600 text-white py-3 rounded-lg font-semibold hover:bg-green-700">📝 Apply for Installment</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <a href="#" id="wa-float" class="whatsapp-float bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition flex items-center justify-center">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.835 7.835 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.626-2.961 6.584-6.591 6.584zm3.615-4.934c-.197-.099-1.17-.578-1.353-.644-.182-.065-.315-.099-.445.099-.132.197-.513.644-.629.775-.114.132-.232.148-.429.049-.197-.099-.833-.308-1.588-1.182-.585-.522-.98-1.165-1.095-1.362-.114-.197-.012-.304.087-.403.087-.087.197-.232.296-.346.099-.114.132-.197.197-.33.065-.132.033-.248-.016-.347-.049-.099-.445-1.072-.608-1.466-.16-.388-.323-.335-.445-.34-.114-.005-.248-.005-.381-.005-.132 0-.347.049-.529.248-.182.197-.697.681-.697 1.658 0 .977.713 1.916.812 2.05.099.132 1.393 2.129 3.378 2.984.472.204.841.326 1.129.418.474.151.906.129 1.246.079.381-.057 1.17-.478 1.336-.94.165-.462.165-.858.116-.94-.049-.082-.182-.132-.381-.231z"/>
+        </svg>
+    </a>
+    <script>
+        const productPrice = 68000;
+        const markupPercentage = 0.05;
+        const monthsSelect = document.getElementById('months');
+        const downpaymentInput = document.getElementById('downpayment');
+        const balanceSpan = document.getElementById('balance');
+        const markupSpan = document.getElementById('markup');
+        const totalSpan = document.getElementById('total');
+        const monthlySpan = document.getElementById('monthly');
+
+        function calculateInstallment() {
+            let downPayment = parseInt(downpaymentInput.value) || 0;
+            if (downPayment > productPrice) downPayment = productPrice;
+            if (downPayment < 0) downPayment = 0;
+            const remainingBalance = productPrice - downPayment;
+            const markupAmount = remainingBalance * markupPercentage;
+            const totalPayable = remainingBalance + markupAmount;
+            const months = parseInt(monthsSelect.value);
+            const monthlyInstallment = totalPayable / months;
+            const formatter = new Intl.NumberFormat('en-PK', { style: 'currency', currency: 'PKR', minimumFractionDigits: 0 });
+            balanceSpan.textContent = formatter.format(remainingBalance);
+            markupSpan.textContent = formatter.format(markupAmount);
+            totalSpan.textContent = formatter.format(totalPayable);
+            monthlySpan.textContent = formatter.format(monthlyInstallment);
+        }
+        monthsSelect.addEventListener('change', calculateInstallment);
+        downpaymentInput.addEventListener('input', calculateInstallment);
+        calculateInstallment();
+
+        function generateWhatsAppLink(message) {
+            const phoneNumber = "923001234567"; 
+            return `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+        }
+        document.getElementById('wa-inquiry-btn').addEventListener('click', () => {
+            const msg = `Hello, I am interested in Samsung Galaxy A54 5G. Product price: PKR 68,000. Product link: https://yourstore.com/product/123`;
+            window.open(generateWhatsAppLink(msg), '_blank');
+        });
+        document.getElementById('wa-float').addEventListener('click', (e) => {
+            e.preventDefault();
+            const msg = `Hello, I have a general inquiry about your products.`;
+            window.open(generateWhatsAppLink(msg), '_blank');
+        });
+    </script>
+</body>
+</html>
+'@ | Set-Content -Path "$HOME\Desktop\preview.html" -Encoding UTF8
+
+Write-Host "Success! preview.html has been created on your Desktop." -ForegroundColor Green
